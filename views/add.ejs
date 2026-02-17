@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h2 style="text-align:center;">Add New Employee</h2>
+  <form action="/add" method="POST">
+    <label>Name:</label>
+    <input type="text" name="name" required>
+    <label>Department:</label>
+    <input type="text" name="department" required>
+    <label>Basic Salary:</label>
+    <input type="number" name="salary" min="1" required>
+    <button type="submit">Add Employee</button>
+  </form>
+  <div style="text-align:center;">
+    <a href="/">Back to Dashboard</a>
+  </div>
+</body>
+</html>

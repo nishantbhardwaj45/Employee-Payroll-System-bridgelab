@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; }
+table { width: 80%; margin: 2rem auto; border-collapse: collapse; background: #fff; }
+th, td { padding: 0.75rem 1rem; border: 1px solid #ddd; text-align: left; }
+th { background: #0074D9; color: #fff; }
+tr:nth-child(even) { background: #f9f9f9; }
+form { width: 300px; margin: 2rem auto; background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px #ccc; }
+input, select { width: 100%; padding: 0.5rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 4px; }
+button { background: #0074D9; color: #fff; border: none; padding: 0.75rem 1.5rem; border-radius: 4px; cursor: pointer; }
+button:hover { background: #005fa3; }

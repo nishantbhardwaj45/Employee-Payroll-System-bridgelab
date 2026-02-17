@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Payroll Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1 style="text-align:center;">Employee Payroll Dashboard</h1>
+  <div style="text-align:center; margin-bottom:1rem;">
+    <a href="/add"><button>Add Employee</button></a>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Basic Salary</th>
+        <th>Tax (12%)</th>
+        <th>Net Salary</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% employees.forEach(emp => { %>
+        <tr>
+          <td><%= emp.name %></td>
+          <td><%= emp.department %></td>
+          <td><%= emp.salary %></td>
+          <td><%= (emp.salary * 0.12).toFixed(2) %></td>
+          <td><%= (emp.salary - emp.salary * 0.12).toFixed(2) %></td>
+          <td>
+            <a href="/edit/<%= emp.id %>">Edit</a> |
+            <a href="/delete/<%= emp.id %>" onclick="return confirm('Delete this employee?');">Delete</a>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</body>
+</html>

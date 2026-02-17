@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1708051200000,
+    "name": "John Doe",
+    "department": "HR",
+    "salary": 5000
+  },
+  {
+    "id": 1771221414272,
+    "name": "Yash singh",
+    "department": "Bridge lab",
+    "salary": 200
+  }
+]
